@@ -1,7 +1,7 @@
 // ملف الإعدادات المركزي — كل ما يخص الدعوة يُعدَّل من هنا فقط
 export const invitation = {
-  groom: { name: "جودة", title: "المحامي المستشار", initial: "J" },
-  bride: { name: "هبة", title: "المهندسة", initial: "H" },
+  groom: { name: "جودة", title: "المحامي المستشار", initial: "H" },
+  bride: { name: "هبة", title: "المهندسة", initial: "J" },
 
   opening: {
     line: "على ضوء الفرح، تبدأ حكاية جديدة...",
